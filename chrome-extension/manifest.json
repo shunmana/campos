@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "CampOS V2 WebClass Bridge (Skeleton)",
+  "version": "0.1.0",
+  "description": "CampOS V2専用のWebClass連携Chrome拡張（サーバー側Edge Function送信用の分離骨組み）",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*.supabase.co/functions/v1/webclass-ingest*"
+  ],
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "CampOS V2 WebClass Bridge"
+  }
+}

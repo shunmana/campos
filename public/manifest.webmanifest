@@ -1,0 +1,38 @@
+{
+  "name": "CampOS",
+  "short_name": "CampOS",
+  "description": "大学生活・課題・スケジュールを統合管理する個人向けPWA",
+  "lang": "ja",
+  "start_url": "/campos/",
+  "scope": "/campos/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#0A0B0F",
+  "background_color": "#0A0B0F",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
